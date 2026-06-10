@@ -19,11 +19,11 @@ Una simulación de e-commerce diseñada para dominar la gestión del estado glob
 
 1. Clona este repositorio:
 ```bash
-git clone URL_DE_TU_REPOSITORIO
+git clone https://github.com/JuanAG1003/Carrito-de-Compras-E-commerce-
 ```
 2. Navega a la carpeta del proyecto:
 ```bash
-cd Carrito-de-Compras-E-commerce
+cd Carrito-de-Compras-E-commerce-
 ```
 3. Instala las dependencias:
 ```bash
