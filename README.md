@@ -23,7 +23,7 @@ git clone URL_DE_TU_REPOSITORIO
 ```
 2. Navega a la carpeta del proyecto:
 ```bash
-cd conecta-4
+cd Carrito-de-Compras-E-commerce
 ```
 3. Instala las dependencias:
 ```bash
